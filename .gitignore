@@ -1,0 +1,70 @@
+# ==========================
+# Python + OpenCV + MediaPipe
+# ==========================
+
+# Virtual environments
+venv/
+env/
+cvenv/
+.venv/
+ENV/
+*.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.dll
+*.dylib
+
+# Logs and runtime data
+*.log
+*.out
+*.pid
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Temporary and backup files
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model & ML files
+*.h5
+*.ckpt
+*.tflite
+*.onnx
+*.pkl
+*.joblib
+
+# Videos and test data
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Node (if you use frontend)
+node_modules/
+npm-debug.log*
+
+# Others
+*.zip
+*.tar.gz
